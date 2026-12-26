@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta
+      name="description"
+      content="єРух — українська платформа для відстеження спорту, щоденної фізичної активності, новин, турнірів та спортивних спільнот."
+    />
+    <title>єРух — Спорт, активність і спільноти України</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <div id="app" class="app-root" aria-live="polite"></div>
+
+    <!-- Overlays: Search, Modals, Toasts -->
+    <div id="modal-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="assertive" aria-atomic="true"></div>
+
+    <!-- Classic scripts for zero-build reliability on both file:// and HTTP servers -->
+    <script src="data/mockData.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/views.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
